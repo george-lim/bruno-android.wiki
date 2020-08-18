@@ -11,7 +11,7 @@ fastlane allows you to define lanes, which are just a sequence of steps to accom
 2. The `release` lane releases a new internal build to Google Play. It automatically creates the Android App Bundle on release configuration, and uploads the bundle as well as all metadata under a new internal release to Google Play.
 3. The `promote` lane finds the latest internal build, and promotes it to the production track on Google Play
 
-**Bump Version**
+**Bump Lane**
 
 Before you make a new release, execute the `bump` lane to bump the app version and update the app metadata (eg. changelog, screenshots).
 The `bump` lane supports a `version` parameter which allows you to specify either the bump version type or version number you would like to increment to. For instance, suppose the app version currently reads `versionName 1.0.0` and `versionCode 1`.
@@ -42,3 +42,9 @@ bundle exec fastlane bump version:1.2.3
 ```
 
 Now, navigate to the `fastlane/metadata` folder to make any metadata changes before release. A default changelog is automatically generated for the new version code, but you may still want to edit the changelog.
+
+**Release Lane**
+When you are ready to make an internal release, execute `bundle exec fastlane release` to create a new release on the internal track of Google Play.
+
+**Promote Lane**
+After testing the latest internal release, execute `bundle exec fastlane promote` to promote that release to the production track of Google Play.
