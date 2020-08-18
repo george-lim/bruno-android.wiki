@@ -45,7 +45,9 @@ bundle exec fastlane bump version:1.2.3
 Now, navigate to the `fastlane/metadata` folder to make any metadata changes before release. A default changelog is automatically generated for the new version code, but you may still want to edit the changelog.
 
 **Release Lane**
+
 When you are ready to make an internal release, execute `bundle exec fastlane release` to create a new release on the internal track of Google Play.
 
 **Promote Lane**
+
 After testing the latest internal release, execute `bundle exec fastlane promote` to promote that release to the production track of Google Play.
