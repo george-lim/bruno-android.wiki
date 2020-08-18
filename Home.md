@@ -1,1 +1,4 @@
-Welcome to the bruno-android wiki!
+This wiki is meant to serve as an archive for:
+1. Project setup process
+1. Project deployment process
+1. Team decisions that require extensive documentation to understand (eg. explanation of component design decisions and limitations)
