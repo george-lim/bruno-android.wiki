@@ -1,3 +1,5 @@
+**Keystore Setup**
+
 1. Create a `team` folder in the project root directory and `cd` into it
 2. Create `debug.keystore` by executing:
 ```bash
@@ -37,6 +39,7 @@ ext.debugConfig = [
 The following guides show how to create and add third-party secret keys to `debug-config.gradle`. You may want to consider repeating certain steps to have different secret keys for `release-config.gradle`.
 
 **Google Setup**
+
 1. Create a new project on [Google Cloud](https://console.developers.google.com/projectcreate)
 2. Enable [Maps SDK for Android](https://console.developers.google.com/flows/enableapi?apiid=maps_android_backend&keyType=CLIENT_SIDE_ANDROID)
 3. Enable [Directions API](https://console.developers.google.com/apis/library/directions-backend.googleapis.com?q=Directions)
@@ -46,6 +49,7 @@ The following guides show how to create and add third-party secret keys to `debu
 7. Add the key to `google_api_key` in `debug-config.gradle`
 
 **Spotify Setup**
+
 1. Create a new application from the [Spotify developer dashboard](https://developer.spotify.com/dashboard/applications)
 2. Find the client ID and add it to `spotify_client_id` in `debug-config.gradle`
 3. Find the client secret and add it to `spotify_client_secret` in `debug-config.gradle`
