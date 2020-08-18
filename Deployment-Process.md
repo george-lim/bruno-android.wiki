@@ -1,4 +1,4 @@
-**Setup:**
+**Setup**
 
 1. Install `fastlane` using this [guide](https://docs.fastlane.tools/getting-started/ios/setup/)
 2. Install `bundler` by executing `sudo gem install bundler`
