@@ -18,7 +18,8 @@ The `bump` lane supports a `version` parameter which allows you to specify eithe
 
 ```bash
 # Bump only version code, but keep version name
-bundle exec fastlane bump # app version now reads `versionName 1.0.0` and `versionCode 2`
+bundle exec fastlane bump
+# app version now reads `versionName 1.0.0` and `versionCode 2`
 ```
 ```bash
 # Bump version code and bump version name to reflect patch update
