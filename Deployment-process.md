@@ -2,7 +2,7 @@
 
 1. Install `fastlane` using this [guide](https://docs.fastlane.tools/getting-started/android/setup/)
 2. Install `bundler` by executing `sudo gem install bundler`
-3. Ensure that the file `team/service-account-key.json` exists. Please contact [@george-lim](http://github.com/george-lim) for access to the team's existing service account key. Otherwise, you will need to [create a service account key](https://docs.fastlane.tools/getting-started/android/setup/#setting-up-supply) and copy the JSON file to the team directory.
+3. [Create a service account key](https://docs.fastlane.tools/getting-started/android/setup/#setting-up-supply)
 
 **Understanding fastlane**
 
